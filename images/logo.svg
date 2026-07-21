@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" width="240" height="60">
+<defs>
+<linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#e31937"/>
+<stop offset="100%" stop-color="#ff4757"/>
+</linearGradient>
+<linearGradient id="logoGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop offset="0%" stop-color="#ffffff"/>
+<stop offset="100%" stop-color="#cccccc"/>
+</linearGradient>
+</defs>
+<g>
+<g transform="translate(5,8)">
+<polygon points="22,0 42.4,11.5 42.4,34.5 22,46 1.6,34.5 1.6,11.5" fill="none" stroke="url(#logoGrad)" stroke-width="2"/>
+<path d="M9 14L31 14M9 17L21 17L21 35M31 14L31 35L22 35L22 32L28 32L28 17L22 17L22 14Z" fill="url(#logoGrad)"/>
+<circle cx="22" cy="22" r="1.8" fill="#ffffff"/>
+</g>
+<text x="60" y="34" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="800" fill="url(#logoGrad2)" letter-spacing="-0.5">tsguanqian</text>
+<text x="61" y="48" font-family="Inter,Arial,sans-serif" font-size="9" font-weight="500" fill="#888888" letter-spacing="3">DIGITAL · CRAFT · STUDIO</text>
+</g>
+</svg>

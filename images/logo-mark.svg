@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="50" height="50">
+<defs>
+<linearGradient id="markGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#e31937"/>
+<stop offset="100%" stop-color="#ff4757"/>
+</linearGradient>
+</defs>
+<polygon points="25,2 45.5,13.5 45.5,36.5 25,48 4.5,36.5 4.5,13.5" fill="none" stroke="url(#markGrad)" stroke-width="2"/>
+<path d="M12 17L33 17M12 19L22 19L22 36M33 17L33 36L24 36L24 33L30 33L30 19L24 19L24 17Z" fill="url(#markGrad)"/>
+<circle cx="25" cy="25" r="1.8" fill="#ffffff"/>
+</svg>
